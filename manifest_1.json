@@ -1,0 +1,1 @@
+{"name": "Knight", "short_name": "Knight", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0f0d16", "theme_color": "#0f0d16", "icons": [{"src": "knight-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "knight-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
